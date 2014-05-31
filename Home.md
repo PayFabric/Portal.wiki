@@ -10,7 +10,7 @@ The process of registering an account of PayFabric is almost the same with other
 ## [Define Devices](#definedevice)
 You may want to go back [Glossary](https://github.com/PayFabric/Portal#glossary) to review the concepts of "Device ID" and "Device Password". Developers have to create at least one device before consuming Payment APIs. To populate a new Device ID, navigate through **Main > DEV Central > Devices**. Below screen is what you will get if everything goes fine.
 
-device.jpg goes here >>>
+![device id](http://repo.payfabric.com/quickstart/deviceid.jpg)
 
 By clicking "Generate" button on the top left corner, the data entry form will be displayed. And you will populate the "Device Name", "Password", and "Confirm Password". Once you successfully submitting the new record, a Device ID will be created and displayed in the gridview below. 
 
@@ -20,11 +20,11 @@ By clicking "Generate" button on the top left corner, the data entry form will b
 ## [Setup Gateway Account](#gatewayaccount)
 Merchant's gateway account information has to be encrypted and stored into PayFabric before any payment transaction can be successfully submitted onto. By navigating through **Main > Configuration > Gateway Account Profiles**, you can open the page to create new gateway account profile just like below.
 
-Gateway1.jpg goes here >>>
+![gateway](http://repo.payfabric.com/quickstart/gateway1.jpg)
 
 By clicking the button "Create", the below screen is displayed to you. You will populate all fields in the form.
 
-gateway2.png goes here >>>
+![gateway 2](http://repo.payfabric.com/quickstart/gateway2.png)
 
 The 4 fields above the section "Gateway Fields" are required by PayFabric system, whereas, those fields within the "Gateway Fields" section are required by gateway. So that, for different gateways, the gateway fields are totally different. The explanation of PayFabric fields are as below, and we will introduce the gateway fields in seperate chapters.
 
