@@ -2,7 +2,7 @@
 To start integration with PayFabric, developers will have to pre-configure something on PayFabric portal. The simplest scenario is you are just consuming the **Payment APIs**, in this case, you have to
 * [Register a PayFabric Account](#register)
 * [Define Devices](#)
-* [Setup a Gateway Account](#)
+* [Setup a Gateway Account](https://github.com/PayFabric/Portal/wiki#setup-gateway-account)
 
 ## [Register PayFabric Account](#register)
 The process of registering an account of PayFabric is almost the same with other web applications in general. You will navigate your browser to ``https://sandbox.payfabric.com`` or ``https://www.payfabric.com``, click sign up link, and populate all necessary fields of registration form to submit. Later, you will receive an activation email from support@payfabric.com, which contains an activation link you have to confirm your registration. If everything goes fine, you can login PayFabric portal with your activated account.
@@ -36,4 +36,3 @@ The 4 fields above the section "Gateway Fields" are required by PayFabric system
 | Card Class    | Credit or ECheck. These are tender types this connector and process can support.|  
 
 By picking up one connector, "Gateway Fields" section is displayed right away, which merchant will populate the neccessary fields. The details for the gateway fields are beyond the scope of this page, however you can drill down to them in [Gateway Fields Guide](#).
-
