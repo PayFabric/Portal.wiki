@@ -12,7 +12,7 @@ And currently, PayFabric support setup of below gateways.
 * Authorize.Net
 * WorldPay
 
-Below we will explain more by each gateway. We only listed the minimum required fields for **sandbox** environment to get the testing running. Live environment will have same fields but different field values.
+Below we will explain more by each gateway. We only listed the minimum required fields for **sandbox** environment to get the testing running. Live environment will have same fields but different field values. You might want to go back [Setup Gateway Account](https://github.com/PayFabric/Portal/wiki#setup-gateway-account) to review the process on PayFabric Portal.
 
 ## Payflowpro
 
