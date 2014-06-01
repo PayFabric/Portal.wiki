@@ -4,7 +4,7 @@ PayFabric support multiple and growing payment gateways. Each gateway will have 
 
 ![gateway](http://repo.payfabric.com/userguide/gateway3.jpg)
 
-And currently, PayFabric support 5 gateways' configurations.
+And currently, PayFabric support setup of below gateways.
 * Payflowpro (Paypal)
 * FirstData
 * FristData GGe4
