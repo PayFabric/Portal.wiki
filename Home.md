@@ -37,8 +37,8 @@ The 4 fields above the section "Gateway Fields" are required by PayFabric system
 
 By picking up one connector, "Gateway Fields" section is displayed right away, which merchant will populate the neccessary fields. The details for the gateway fields are beyond the scope of this page, however you can drill down to them in [Gateway Account Profiles](https://github.com/PayFabric/Portal/wiki/Gateway-Account-Profiles).
 
-# Extended Reading
-* [PayFabric Settings]
-* [L2/3 Fields Default]
-* [Receipt Email]
-* [Themes]
+# Advance Settings
+* [PayFabric Settings]()
+* [L2/3 Fields Default]()
+* [Receipt Email]()
+* [Themes]()
