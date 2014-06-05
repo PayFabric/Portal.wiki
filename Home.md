@@ -40,5 +40,5 @@ By picking up one connector, "Gateway Fields" section is displayed right away, w
 # Advance Settings
 * [PayFabric Settings](https://github.com/PayFabric/Portal/wiki/PayFabric-Settings)
 * [L2/3 Fields Default](https://github.com/PayFabric/Portal/wiki/L2-and-L3-Fields-Default)
-* Receipt Email
+* [Receipt Email](https://github.com/PayFabric/Portal/wiki/Payment-Receipt)
 * Themes
