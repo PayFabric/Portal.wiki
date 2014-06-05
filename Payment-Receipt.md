@@ -19,13 +19,13 @@ Setup the email template. PayFabric support to setup seperate email templates fo
 
 ### Template Parameters
 Following parameters are able to be embeded into email templates:
-* [[Customer Name]]
-* [[Company Name]]
-* [[Company Address]]
-* [[Transaction Key]]
-* [[Transaction Date]]
-* [[Transaction Amount]]
-* [[Transaction Status]]
-* [[Transaction Type]]
-* [[Masked Account Number]]
-* [[Line Items]]
+* \[\[Customer Name\]\]
+* \[\[Company Name\]\]
+* \[\[Company Address\]\]
+* \[\[Transaction Key\]\]
+* \[\[Transaction Date\]\]
+* \[\[Transaction Amount\]\]
+* \[\[Transaction Status\]\]
+* \[\[Transaction Type\]\]
+* \[\[Masked Account Number\]\]
+* \[\[Line Items\]\]
