@@ -55,9 +55,9 @@ Following parameters are able to be embeded into email templates. At the moment 
 | \[\[TransactionType\]\]   | Transaction type of this transaction. e.g. Sale, Pre-Authorization, Capture, Refund, Cancel|
 | \[\[TransactionAmount\]\]   | Transaction amount of this transaction. This amount will be equal to total amount|
 | \[\[TenderType\]\]   | Tender type of this transaction. |
-| \[\[CardHolderFirstName\]\]   | |
-| \[\[CardHolderMiddleName\]\]   | |
-| \[\[CardHolderLastName\]\]   | |
-| \[\[MaskedAccount\]\]   | |
-| \[\[MaskedCheck\]\]   | |
-| \[\[OriginationID\]\]   | |
+| \[\[CardHolderFirstName\]\]   | Card holder first name|
+| \[\[CardHolderMiddleName\]\]   | Card holder middle name|
+| \[\[CardHolderLastName\]\]   | Card holder last name|
+| \[\[MaskedAccount\]\]   | Masked credit card number|
+| \[\[MaskedCheck\]\]   | Masked check number|
+| \[\[OriginationID\]\]   | Gateway origination id|
