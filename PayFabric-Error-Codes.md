@@ -1,5 +1,5 @@
 | Code | Source | Source Error Code| Short Message | Long Message |
-| -----|:------|:----------------|:----------------|:------|
+|-----|:------|:----------------|:----------------|:------|
 |1000|PayFabric|1000|Generic Error|PayFabric generic error|
 |1001|AuthorizeNet|1|This transaction has been approved.||
 |1002|AuthorizeNet|2|This transaction has been declined.||
