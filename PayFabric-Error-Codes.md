@@ -1,4 +1,4 @@
-| Code | Source | Source Error Code| Short Message | Long Message |
+| Code | Source | Src Code| Short Message | Long Message |
 |-----|:------|:----------------|:----------------|:------|
 |1000|PayFabric|1000|Generic Error|
 |1001|AuthorizeNet|1|This transaction has been approved.|
