@@ -18,6 +18,8 @@ The "Themes" page can be displayed by navigating ** DEV Central > Themes ** on t
 
 ![themes](https://s3-us-west-1.amazonaws.com/github-screenshot-repository/v2/themes.png)
 
+After this step, you can go back to "Device Management" page and configure the "Default Theme" for your device. Besides configuring theme for device, you can also "Change" device name, "Reset" device password, "Revoke" the device, or "Delete" this device. "Revoke" device means regenerate the Guid, this is for better security concerns.
+
 > Please keep your device id and password secure. If it's possible, you will want to change the device password periodically to improve the security level.
 
 
