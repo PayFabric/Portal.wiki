@@ -12,7 +12,11 @@ You may want to go back [Glossary](https://github.com/PayFabric/Portal/tree/v2#g
 
 ![device id](https://s3-us-west-1.amazonaws.com/github-screenshot-repository/v2/deviceid.png)
 
-You can keep on adding multiple devices based on your business scenarios of your company. Normally, one device is corresponding to one kind of application.  
+You can keep on adding multiple devices based on your business scenarios of your company. Normally, one device is corresponding to one kind of application. Different application may have different demand of displaying PayFabric hosted payment page. This is **PayFabric Theme** coming into picture. A "Theme" can be assigned to a device to enable the PayFabric hosted page get a specific UI when loading at that device. You must notice that there's a column in above grid, named "Default Theme". However you will be informed "You don't have a theme, you can go to Theme page to create one" at this moment. 
+
+The "Themes" page can be displayed by navigating ** DEV Central > Themes ** on the left menu. You will be landing on below page. To create a new theme, you can click the button "Create New" and save. The below screen demos the simplest example, that is, change all the hyperlink's font color to red. And of course, you can add more css code here to affect the PayFabric hosted payment page. However, if you don't utilize the PayFabric hosted payment page, you can feel free to leave it blank.
+
+![themes](https://s3-us-west-1.amazonaws.com/github-screenshot-repository/v2/themes.png)
 
 > Please keep your device id and password secure. If it's possible, you will want to change the device password periodically to improve the security level.
 
