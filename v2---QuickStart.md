@@ -24,15 +24,13 @@ After this step, you can go back to "Device Management" page and configure the "
 
 
 ## Setup Gateway Account
-Merchant's gateway account information has to be encrypted and stored into PayFabric before any payment transaction can be successfully submitted onto. By navigating through **Main > Configuration > Gateway Account Profiles**, you can open the page to create new gateway account profile just like below.
+Merchant's gateway account information has to be encrypted and stored into PayFabric before any payment transaction can be successfully submitted onto. By navigating through **Main > Configuration > Gateway Account Profiles**, you can open the page to create new gateway account profile.
 
-![gateway](http://repo.payfabric.com/quickstart/gateway1.jpg)
+By clicking the button "Create", the below screen is displayed to you. You will populate all necessary fields  in the form.
 
-By clicking the button "Create", the below screen is displayed to you. You will populate all fields in the form.
+![gateway 2](https://s3-us-west-1.amazonaws.com/github-screenshot-repository/v2/gateway_profile.png)
 
-![gateway 2](http://repo.payfabric.com/quickstart/gateway2.png)
-
-The 4 fields above the section "Gateway Fields" are required by PayFabric system, whereas, those fields within the "Gateway Fields" section are required by gateway. So that, for different gateways, the gateway fields are totally different. The explanation of PayFabric fields are as below, and we will introduce the gateway fields in seperate chapters.
+The 4 fields above the section "Gateway Fields" are required by PayFabric system, whereas, those fields within the "Gateway Fields" section are required by gateway. So that, for different gateways, the gateway fields are  different. The explanation of PayFabric fields are as below, and we will introduce the gateway fields in separate chapters.
 
 | Field                | Definition   | 
 | :--------------------|:-------------| 
@@ -41,9 +39,11 @@ The 4 fields above the section "Gateway Fields" are required by PayFabric system
 | Processor            | Filtered by Connector. These are corresponding to the bank processors belong to a specific payment gateway. |
 | Card Class           | Credit or ECheck. These are tender types this connector and process can support.|  
 
-By picking up one connector, "Gateway Fields" section is displayed right away, which merchant will populate the neccessary fields. The details for the gateway fields are beyond the scope of this page, however you can drill down to them in [Gateway Account Profiles](https://github.com/PayFabric/Portal/wiki/Gateway-Account-Profiles).
+By picking up one connector, "Gateway Fields" section is displayed, where merchant will populate the necessary fields. The details for the gateway fields are beyond the scope of this page, however you can drill down to them in [Gateway Account Profiles](https://github.com/PayFabric/Portal/wiki/Gateway-Account-Profiles).
 
-# Advance Settings
+So, that's it! You are ready now to call the PayFabric Payment API. Read more detail [Here](https://github.com/PayFabric/API/V2) about the capabilities of ours for developers.
+
+# Advanced Settings for integrating PayFabric Hosted Payment Page (PCI DSS Certified)
 * [PayFabric Settings](https://github.com/PayFabric/Portal/wiki/PayFabric-Settings)
 * [L2/3 Fields Default](https://github.com/PayFabric/Portal/wiki/L2-and-L3-Fields-Default)
 * [Receipt Email](https://github.com/PayFabric/Portal/wiki/Payment-Receipt)
