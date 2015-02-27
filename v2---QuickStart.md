@@ -43,7 +43,8 @@ By picking up one connector, "Gateway Fields" section is displayed, where mercha
 
 So, that's it! You are ready now to call the PayFabric Payment API. Read more detail [Here](https://github.com/PayFabric/API/V2) about the capabilities of ours for developers.
 
-# Advanced Settings for integrating PayFabric Hosted Payment Page (PCI DSS Certified)
+# Advanced Settings
+For those people who want to integrat ##PayFabric Hosted Payment Page (PCI DSS Certified)
 * [PayFabric Settings](https://github.com/PayFabric/Portal/wiki/PayFabric-Settings)
 * [L2/3 Fields Default](https://github.com/PayFabric/Portal/wiki/L2-and-L3-Fields-Default)
 * [Receipt Email](https://github.com/PayFabric/Portal/wiki/Payment-Receipt)
