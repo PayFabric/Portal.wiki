@@ -2,17 +2,18 @@
 
 PayFabric support multiple and growing payment gateways. Each gateway will have their own setup information , therefore PayFabric support these setup with a flexible way. As you are switching the "Connector" field on the Gateway Account Profiles page, the "Gateway Fields" section will be refreshed in accordance with your selection.
 
-![gateway](http://repo.payfabric.com/userguide/gateway3.jpg)
-
-And currently, PayFabric support setup of below gateways.
+And currently, PayFabric support below gateways.
 * Payflowpro (Paypal)
-* FirstData
 * FristData GGe4
 * USAePey
 * Authorize.Net
 * WorldPay
+* Cybersource
+* Moneris
+* PayFuse
+* Paymentech
 
-Below we will explain more by each gateway. We only listed the minimum required fields for **sandbox** environment to get the testing running. Live environment will have same fields but different field values. You might want to go back [Setup Gateway Account](https://github.com/PayFabric/Portal/wiki#setup-gateway-account) to review the process on PayFabric Portal.
+We only listed the minimum required fields for **sandbox** environment to get the testing running. Live environment of gateways will have same field list but different field values. You might want to go back [Setup Gateway Account](https://github.com/PayFabric/Portal/wiki#setup-gateway-account) to review the process of creating a gateway account profile on PayFabric.
 
 ## Payflowpro
 
@@ -24,16 +25,6 @@ Below we will explain more by each gateway. We only listed the minimum required 
 | Vendor   | Allocated by Gateway      |
 | UserID   | Allocated by Gateway      |
 | Password | Allocated by Gateway      |
-
-## FirstData
-
-| Field         | Test Value                   | 
-| ------------- |:---------------------------- | 
-| Server.Url    | https://ws.merchanttest.firstdataglobalgateway.com/fdggwsapi/services/order.wsdl | 
-| Username      | Allocated by Gateway      |
-| Password      | Allocated by Gateway      |
-| Result        | Live     |
-| Origin        | ECI      |
 
 ## FirstData GGe4
 
@@ -73,3 +64,18 @@ Below we will explain more by each gateway. We only listed the minimum required 
 | AcctID               | 443 |
 | SubID                | Allocated by Gateway      |
 | MerchantPIN          | Allocated by Gateway      |
+
+## Cybersource
+
+| Field                | Test Value                   | 
+| -------------------- |:---------------------------- | 
+| Server.Address       | ics2test.ic3.com | 
+| MerchantID           | Allocated by Gateway |
+| CurrencyCode         | Allocated by Gateway |
+
+For gateway cybersource, there's a small difference. Gateway requires merchant use X509 certification file. You will see the two file uploading textbox on PayFabric like below:
+
+![fileuploading](https://s3-us-west-1.amazonaws.com/github-screenshot-repository/v2/gateway_cybersource.png)
+
+You will have to upload your X509 files allocated from gateway.
+
