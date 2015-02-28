@@ -79,3 +79,40 @@ For gateway cybersource, there's a small difference. Gateway requires merchant u
 
 You will have to upload your X509 files allocated from gateway.
 
+## Moneris
+
+| Field                | Test Value                   | 
+| -------------------- |:---------------------------- | 
+| Server.Address       | https://esqa.moneris.com:43924/gateway2/servlet/MpgRequest | 
+| Server.Port          | Leave Blank          |
+| StoreID              | Allocated by Gateway |
+| APIToken             | Allocated by Gateway |
+| eCommerceIndicator   | Allocated by Gateway |
+
+## PayFuse
+
+| Field                | Test Value                   | 
+| -------------------- |:---------------------------- | 
+| Server.Address       | https://xmlic.cts.payfuse.com | 
+| Server.Port          | 443          |
+| UserName             | Allocated by Gateway |
+| Password             | Allocated by Gateway |
+| Alias                | Allocated by Gateway |
+| Mode                 | Y                    |
+| CurrencyCode         | 840                  |
+
+Please note the "CurrencyCode" field is for US Dollar. If you are using PayFuse collecting money from other countries, you may consult to your gateway support to get the actual currency code.
+
+## Paymentech
+
+| Field                | Test Value                   | 
+| -------------------- |:---------------------------- | 
+| Server.Address       | https://orbitalvar1.paymentech.net/authorize | 
+| MerchantID           | Allocated by Gateway|
+| BIN                  | Allocated by Gateway |
+| UserName            | Allocated by Gateway |
+| Password                | Allocated by Gateway |
+| TerminalID           | Allocated by Gateway |
+| IndustryType         |  Allocated by Gateway |
+| CurrencyCode         |  Allocated by Gateway |
+| CurrencyExponent    |  Allocated by Gateway |
