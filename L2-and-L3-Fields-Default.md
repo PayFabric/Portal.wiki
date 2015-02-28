@@ -18,7 +18,6 @@ L2/3 Fields Default is configured by gateway account profiles.
 
 There're two ways to apply the default fields:
 
-1. Apply default values only when the developers submit level 2/3 data. By choosing this option, the default settings apply only if developer send level 2/3 fields proactively. PayFabric is going to fill the missing fields based on your settings.
+1. **Apply default values only when the developers submit level 2/3 data**. By choosing this option, the default settings apply only if developer send level 2/3 fields proactively. PayFabric is going to fill the missing fields based on your settings.
 
-1. Apply default values, whether the developer submits level 2/3 data or not. By choosing this option, the default settings always apply even if developer doesn't send level 2/3 at all.  
-
+1. **Apply default values, whether the developer submits level 2/3 data or not**. By choosing this option, the default settings always apply even if developer doesn't send level 2/3 at all.  
