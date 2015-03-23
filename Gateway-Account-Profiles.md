@@ -61,7 +61,7 @@ We only listed the minimum required fields for **sandbox** environment to get th
 | Field                | Test Value                   | 
 | -------------------- |:---------------------------- | 
 | Server.Url           | https://trans.worldpay.us/Web/services/TransactionService | 
-| AcctID               | 443 |
+| AcctID               | Allocated by Gateway      |
 | SubID                | Allocated by Gateway      |
 | MerchantPIN          | Allocated by Gateway      |
 
@@ -101,7 +101,7 @@ You will have to upload your X509 files allocated from gateway.
 | Mode                 | Y                    |
 | CurrencyCode         | 840                  |
 
-Please note the "CurrencyCode" field is for US Dollar. If you are using PayFuse collecting money from other countries, you may consult to your gateway support to get the actual currency code.
+Please note the "CurrencyCode" field is for US Dollar. If you are using PayFuse collecting money from other countries, you may consult to your gateway support to get the actual currency code. PayFabric will use the currency code on transaction when processing transaction.
 
 ## Paymentech
 
@@ -110,8 +110,6 @@ Please note the "CurrencyCode" field is for US Dollar. If you are using PayFuse 
 | Server.Address       | https://orbitalvar1.paymentech.net/authorize | 
 | MerchantID           | Allocated by Gateway|
 | BIN                  | Allocated by Gateway |
-| UserName            | Allocated by Gateway |
-| Password                | Allocated by Gateway |
 | TerminalID           | Allocated by Gateway |
 | IndustryType         |  Allocated by Gateway |
 | CurrencyCode         |  Allocated by Gateway |
