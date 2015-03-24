@@ -24,7 +24,7 @@ After this step, you can go back to "Device Management" page and configure the "
 
 
 ## Setup Gateway Account
-Merchant's gateway account information has to be encrypted and stored into PayFabric before any payment transaction can be successfully submitted onto. By navigating through **Main > Configuration > Gateway Account Profiles**, you can open the page to create new gateway account profile.
+Merchant's gateway account information has to be encrypted and stored into PayFabric before any payment transaction can be successfully submitted onto. By navigating through **Configuration > Gateway Account Profiles**, you can open the page to create new gateway account profile.
 
 By clicking the button "Create", the below screen is displayed to you. You will populate all necessary fields  in the form.
 
