@@ -1,4 +1,4 @@
-# Quick Start in 5 minutes
+# Quick Start in five minutes
 To start integration with PayFabric, developers will have to pre-configure something on PayFabric portal. The simplest scenario is you are just consuming the **Payment APIs**, in this case, you have to
 * [Register a PayFabric Account](https://github.com/PayFabric/Portal/wiki#register-payfabric-account)
 * [Define Devices](https://github.com/PayFabric/Portal/wiki#define-devices)
