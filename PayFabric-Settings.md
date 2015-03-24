@@ -1,5 +1,5 @@
 # Summary
-Merchant navigate through `Main > Configuration > PayFabric Settings`. The below screenshot is a typical example of settings. We will go over them one by one in following sections.
+Merchant navigate through **Configuration > PayFabric Settings**. The below screenshot is a typical example of settings. We will go over them one by one in following sections.
 
 ![settings](https://s3-us-west-1.amazonaws.com/github-screenshot-repository/v2/settings.png)
 
