@@ -41,7 +41,7 @@ The 4 fields above the section "Gateway Fields" are required by PayFabric system
 
 By picking up one connector, "Gateway Fields" section is displayed, where merchant will populate the necessary fields. The details for the gateway fields are beyond the scope of this page, however you can drill down to them in [Gateway Account Profiles](https://github.com/PayFabric/Portal/wiki/Gateway-Account-Profiles).
 
-So, that's it! You are ready now to call the PayFabric Payment API. Read more detail [Here](https://github.com/PayFabric/APIs/tree/V2) about the capabilities of ours for developers.
+So, that's it! You are ready now to call the PayFabric Payment API. Read more detail [Here](https://github.com/PayFabric/APIs/tree/v2) about the capabilities of ours for developers.
 
 # Advanced Settings
 For those developers who want to integrate **PayFabric Hosted Payment Page (PCI DSS Certified)** 
