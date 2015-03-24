@@ -1,5 +1,5 @@
 # Summary
-Merchant can turn on the feature that send payment receipt to end customer after a transaction is processed. To do this, navigate through **Main > Configuration > Receipt Email**. Below is the screen:
+Merchant can turn on the feature that send payment receipt to end customer after a transaction is processed. To do this, navigate through **Configuration > Receipt Email**. Below is the screen:
 
 ![receipt](https://s3-us-west-1.amazonaws.com/github-screenshot-repository/v2/paymentreceipt.png)
 
