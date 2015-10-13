@@ -48,4 +48,4 @@ For those developers who want to integrate **PayFabric Hosted Payment Page (PCI 
 * [PayFabric Settings](https://github.com/PayFabric/Portal/wiki/PayFabric-Settings)
 * [L2/3 Fields Default](https://github.com/PayFabric/Portal/wiki/L2-and-L3-Fields-Default)
 * [Receipt Email](https://github.com/PayFabric/Portal/wiki/Payment-Receipt)
-* [Themes](https://github.com/PayFabric/Themes)
+* [Themes](https://github.com/PayFabric/Portal/wiki/Themes)
