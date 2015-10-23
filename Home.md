@@ -39,7 +39,7 @@ The 4 fields above the section "Gateway Fields" are required by PayFabric system
 | Processor            | Filtered by Connector. These are corresponding to the bank processors belong to a specific payment gateway. |
 | Card Class           | Credit or ECheck. These are tender types this connector and process can support.|  
 
-By picking up one connector, "Gateway Fields" section is displayed, where merchant will populate the necessary fields. The details for the gateway fields are beyond the scope of this page, however you can drill down to them in [Gateway Account Profiles](https://github.com/PayFabric/Portal/wiki/Gateway-Account-Profiles).
+By picking up one connector, "Gateway Fields" section is displayed, where merchant will populate the necessary fields. To see in-depth details for the required fields for each gateway, check out the [Gateway Account Profiles](https://github.com/PayFabric/Portal/wiki/Gateway-Account-Profiles) page.
 
 So, that's it! You are ready now to call the PayFabric Payment API. Read more detail [Here](https://github.com/PayFabric/APIs/tree/v2) about the capabilities of ours for developers.
 
