@@ -26,17 +26,51 @@ Navigate through Home > Dev Central > Devices to open below page. This is device
 
 The PayFabric Hosted page has a variety of different elements on the page.  Here is a list of the most common of them and their HTML Element IDs, types and the controlling CSS class name of the label and element (here after referred to as the block).
 
-| Field | Block Class Name | Element ID | Element Type |
-| :--- | :--- | :--- | :--- |
-| Gateway Account | setupid | SetupID_ID | Drop Down Box |
-| Transaction Type | trxtype | TransactionType | Drop Down Box |
-| Batch Number | batch | BatchNumber | Text Box |
-| Pay Later | paylater | PayLater | Text Box (Date Picker) |
-| Transaction Amount | total | TrxAmount | Text Box |
-| Currency | currency | CurrencyCode | Drop Down Box |
+| Field | Block Class Name | Element ID | Element Type | Note |
+| :--- | :--- | :--- | :--- | :--- |
+| Gateway Account | setupid | SetupID_ID | Drop Down Box |  |
+| Transaction Type | trxtype | TransactionType | Drop Down Box | |
+| Batch Number | batch | BatchNumber | Text Box | |
+| Pay Later | paylater | PayLater | Text Box (Date Picker) | |
+| Transaction Amount | total | TrxAmount | Text Box | |
+| Currency | currency | CurrencyCode | Drop Down Box | |
+| Billing Information | N/A | billaddress | Grouping | See [Billing Fields](#billing-fields) |
+| Shipping Information | N/A | shipaddress| Grouping | See [Shipping Fields](#shipping-fields) |
 
-### Examples
+### JQuery Examples
 
 To remove the Transaction Type Block from the page, try `$('.trxtype').remove();`
 
 To make the Transaction Amount Element read-only, try `$('#TrxAmount').attr('readonly', 'true')`
+
+## Billing Fields
+
+| Field | Block Class Name | Element ID | Element Type | Note |
+| :--- | :--- | :--- | :--- | :--- |
+| Address Line 1 | N/A | NewBillAddresses_AddressLine1 | Text Box |  |
+| Address Line 2 | N/A | NewBillAddresses_AddressLine2 | Text Box |  |
+| Address Line 3 | N/A | NewBillAddresses_AddressLine3 | Text Box |  |
+| City | City | NewBillAddresses_CityCode | Text Box |  |
+| State/Province | State | NewBillAddresses_StateCode | Text Box |  |
+| Zip/Postal Code | Zip | NewBillAddresses_ZipCode | Text Box |  |
+| Country | N/A | NewBillAddresses_CountryCode | Text Box |  |
+| Phone | N/A | NewBillAddresses_Phone1 | Text Box |  |
+| Email | N/A | NewBillAddresses_Email | Text Box |  |
+
+## Shipping Fields
+
+| Field | Block Class Name | Element ID | Element Type | Note |
+| :--- | :--- | :--- | :--- | :--- |
+| Historic Address List | addresslist | shipaddresslist | Drop Down Box |  |
+| Use New Address | usenewaddress | shipuse | Check Box | Visible when Use History Address checked |
+| Address Line 1 | N/A | NewShipAddresses_AddressLine1 | Text Box |  |
+| Address Line 2 | N/A | NewShipAddresses_AddressLine2 | Text Box |  |
+| Address Line 3 | N/A | NewShipAddresses_AddressLine3 | Text Box |  |
+| City | City | NewShipAddresses_CityCode | Text Box |  |
+| State/Province | State | NewShipAddresses_StateCode | Text Box |  |
+| Zip/Postal Code | Zip | NewShipAddresses_ZipCode | Text Box |  |
+| Country | N/A | NewShipAddresses_CountryCode | Text Box |  |
+| Phone | N/A | NewShipAddresses_Phone1 | Text Box |  |
+| Email | N/A | NewShipAddresses_Email | Text Box |  |
+| Use History Address | N/A | useoldAddress | Check Box | Visible when Use New Address checked |
+| Same As Billing | N/A | asbilluse | Check Box | Visible when Use New Address checked |
