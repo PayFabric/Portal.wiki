@@ -36,12 +36,8 @@ The PayFabric Hosted page has a variety of different elements on the page.  Here
 | Currency | currency | CurrencyCode | Drop Down Box | |
 | Billing Information | N/A | billaddress | Grouping | See [Billing Fields](#billing-fields) |
 | Shipping Information | N/A | shipaddress| Grouping | See [Shipping Fields](#shipping-fields) |
+| Payment Information | N/A | payment | Grouping | See [Payment Fields](#payment-fields) |
 
-### JQuery Examples
-
-To remove the Transaction Type Block from the page, try `$('.trxtype').remove();`
-
-To make the Transaction Amount Element read-only, try `$('#TrxAmount').attr('readonly', 'true')`
 
 ## Billing Fields
 
@@ -61,7 +57,7 @@ To make the Transaction Amount Element read-only, try `$('#TrxAmount').attr('rea
 
 | Field | Block Class Name | Element ID | Element Type | Note |
 | :--- | :--- | :--- | :--- | :--- |
-| Historic Address List | addresslist | shipaddresslist | Drop Down Box |  |
+| Historic Address Selector | addresslist | shipaddresslist | Drop Down Box |  |
 | Use New Address | usenewaddress | shipuse | Check Box | Visible when Use History Address checked |
 | Address Line 1 | N/A | NewShipAddresses_AddressLine1 | Text Box |  |
 | Address Line 2 | N/A | NewShipAddresses_AddressLine2 | Text Box |  |
@@ -74,3 +70,26 @@ To make the Transaction Amount Element read-only, try `$('#TrxAmount').attr('rea
 | Email | N/A | NewShipAddresses_Email | Text Box |  |
 | Use History Address | N/A | useoldAddress | Check Box | Visible when Use New Address checked |
 | Same As Billing | N/A | asbilluse | Check Box | Visible when Use New Address checked |
+
+
+## Payment Fields
+
+| Field | Block Class Name | Element ID | Element Type | Note |
+| :--- | :--- | :--- | :--- | :--- |
+| Historic Card Selector | historycards | ChosenCardID | Drop Down Box |  |
+| Card Information | CardContainer | N/A | Grouping | Below Fields are included in this group |
+| Account # | N/A | NewCard_CardNumber | Text Box |  |
+| Expiration Date | CardDate | exptime1 *and* exptime2 | Text Box |  |
+| CVV | cvv2 | NewCard_SecurityCode | Text Box |  |
+| Card Name | NameOnCard | N/A | Grouping |  |
+| First Name | FirstName | NewCard_CardHolderFirstName | Text Box |  |
+| Middle Initial | MiddleInitial | NewCard_CardHolderMiddleName | Text Box |  |
+| Last Name | LastName | NewCard_CardHolderLastName | Text Box |  |
+| Save Card | savecard_h6Container | NewCard_IsSaveCard | Check Box |  |
+| Is Default Card | savecard_h6Container | NewCard_IsDefaultCard | Check Box | Visible when Save Card is ticked or existing card |
+
+## JQuery Examples
+
+To remove the Transaction Type Block from the page, try `$('.trxtype').remove();`
+
+To make the Transaction Amount Element read-only, try `$('#TrxAmount').attr('readonly', 'true')`
