@@ -26,6 +26,8 @@ Navigate through Home > Dev Central > Devices to open below page. This is device
 
 The PayFabric Hosted page has a variety of different elements on the page.  Here is a list of the most common of them and their HTML Element IDs, types and the controlling CSS class name of the label and element (here after referred to as the block).
 
+PayFabric Themes support the use of both Cascading Style Sheets (CSS) and JavaScript.  Our Hosted Pages are automatically loaded with JQuery.  You are able to use the JQuery ID and CSS Class selectors, such as `$("#SetupID_ID")` for specific Element ID's and `$(".setupid")` for the Block Class Names, for additional ID's and Class Names please see the below tables.
+
 | Field | Block Class Name | Element ID | Element Type | Note |
 | :--- | :--- | :--- | :--- | :--- |
 | Gateway Account | setupid | SetupID_ID | Drop Down Box |  |
@@ -52,6 +54,7 @@ The PayFabric Hosted page has a variety of different elements on the page.  Here
 | Country | N/A | NewBillAddresses_CountryCode | Text Box |  |
 | Phone | N/A | NewBillAddresses_Phone1 | Text Box |  |
 | Email | N/A | NewBillAddresses_Email | Text Box |  |
+
 
 ## Shipping Fields
 
