@@ -61,3 +61,5 @@ Following parameters are able to be embeded into email templates. At the moment 
 | \[\[MaskedAccount\]\]   | Masked credit card number|
 | \[\[MaskedCheck\]\]   | Masked check number|
 | \[\[OriginationID\]\]   | Gateway origination id|
+| \[\[CardName\]\]   |Card Type of the card which used to process transaction, like Visa, MasterCard, JCB, etc...|
+| \[\[BillToZip\]\]   | Billing zip of this transaction|
