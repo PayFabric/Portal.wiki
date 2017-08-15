@@ -89,20 +89,6 @@ You will have to upload your X509 files allocated from gateway.
 | APIToken             | `<Obtain account info from gateway provider>` |
 | eCommerceIndicator   | `<Obtain account info from gateway provider>` |
 
-## PayFuse
-
-| Field                | Test Value                   | 
-| -------------------- |:---------------------------- | 
-| Server.Address       | https://xmlic.cts.payfuse.com | 
-| Server.Port          | 443          |
-| UserName             | `<Obtain account info from gateway provider>` |
-| Password             | `<Obtain account info from gateway provider>` |
-| Alias                | `<Obtain account info from gateway provider>` |
-| Mode                 | Y                    |
-| CurrencyCode         | 840                  |
-
-Please note the "CurrencyCode" field is for US Dollar. If you are using PayFuse collecting money from other countries, you may consult to your gateway support to get the actual currency code. PayFabric will use the currency code on transaction when processing transaction.
-
 ## Paymentech
 
 | Field                | Test Value                   | 
