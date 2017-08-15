@@ -21,20 +21,20 @@ We only listed the minimum required fields for **sandbox** environment to get th
 | ------------- |:---------------------------- | 
 | Server.Address| pilot-payflowpro.paypal.com  | 
 | Server.Port| 443      |
-| Partner  | Allocated by Gateway      |
-| Vendor   | Allocated by Gateway      |
-| UserID   | Allocated by Gateway      |
-| Password | Allocated by Gateway      |
+| Partner  | `<Obtain account info from gateway provider>`      |
+| Vendor   | `<Obtain account info from gateway provider>`      |
+| UserID   | `<Obtain account info from gateway provider>`      |
+| Password | `<Obtain account info from gateway provider>`      |
 
 ## FirstData GGe4
 
 | Field         | Test Value                   | 
 | ------------- |:---------------------------- | 
 | Server.Url      | https://api.demo.globalgatewaye4.firstdata.com/transaction/v12 | 
-| APIKeyID        | Allocated by Gateway      |
-| HMACKey         | Allocated by Gateway      |
-| GatewayID       | Allocated by Gateway      |
-| GatewayPassword | Allocated by Gateway      |
+| APIKeyID        | `<Obtain account info from gateway provider>`      |
+| HMACKey         | `<Obtain account info from gateway provider>`      |
+| GatewayID       | `<Obtain account info from gateway provider>`      |
+| GatewayPassword | `<Obtain account info from gateway provider>`      |
 
 ## USAePay
 
@@ -42,7 +42,7 @@ We only listed the minimum required fields for **sandbox** environment to get th
 | -------------------- |:---------------------------- | 
 | Server.Address      | test | 
 | Server.Port         | 443 |
-| SourceKey           | Allocated by Gateway      |
+| SourceKey           | `<Obtain account info from gateway provider>`      |
 | TestMode            | False      |
 
 ## Authorize.Net
@@ -51,8 +51,8 @@ We only listed the minimum required fields for **sandbox** environment to get th
 | -------------------- |:---------------------------- | 
 | Server.Address      | https://test.authorize.net/gateway/transact.dll | 
 | Server.Port         | 443 |
-| LoginID             | Allocated by Gateway      |
-| TransactionKey      | Allocated by Gateway|
+| LoginID             | `<Obtain account info from gateway provider>`      |
+| TransactionKey      | `<Obtain account info from gateway provider>`      |
 | TestMode            | False|
 | Version             | 3.1|
 
@@ -61,17 +61,17 @@ We only listed the minimum required fields for **sandbox** environment to get th
 | Field                | Test Value                   | 
 | -------------------- |:---------------------------- | 
 | Server.Url           | https://trans.worldpay.us/Web/services/TransactionService | 
-| AcctID               | Allocated by Gateway      |
-| SubID                | Allocated by Gateway      |
-| MerchantPIN          | Allocated by Gateway      |
+| AcctID               | `<Obtain account info from gateway provider>`      |
+| SubID                | `<Obtain account info from gateway provider>`      |
+| MerchantPIN          | `<Obtain account info from gateway provider>`      |
 
 ## Cybersource
 
 | Field                | Test Value                   | 
 | -------------------- |:---------------------------- | 
 | Server.Address       | ics2test.ic3.com | 
-| MerchantID           | Allocated by Gateway |
-| CurrencyCode         | Allocated by Gateway |
+| MerchantID           | `<Obtain account info from gateway provider>` |
+| CurrencyCode         | `<Obtain account info from gateway provider>` |
 
 For gateway cybersource, there's a small difference. Gateway requires merchant use X509 certification file. You will see the two file uploading textbox on PayFabric like below:
 
@@ -85,9 +85,9 @@ You will have to upload your X509 files allocated from gateway.
 | -------------------- |:---------------------------- | 
 | Server.Address       | https://esqa.moneris.com:43924/gateway2/servlet/MpgRequest | 
 | Server.Port          | Leave Blank          |
-| StoreID              | Allocated by Gateway |
-| APIToken             | Allocated by Gateway |
-| eCommerceIndicator   | Allocated by Gateway |
+| StoreID              | `<Obtain account info from gateway provider>` |
+| APIToken             | `<Obtain account info from gateway provider>` |
+| eCommerceIndicator   | `<Obtain account info from gateway provider>` |
 
 ## PayFuse
 
@@ -95,9 +95,9 @@ You will have to upload your X509 files allocated from gateway.
 | -------------------- |:---------------------------- | 
 | Server.Address       | https://xmlic.cts.payfuse.com | 
 | Server.Port          | 443          |
-| UserName             | Allocated by Gateway |
-| Password             | Allocated by Gateway |
-| Alias                | Allocated by Gateway |
+| UserName             | `<Obtain account info from gateway provider>` |
+| Password             | `<Obtain account info from gateway provider>` |
+| Alias                | `<Obtain account info from gateway provider>` |
 | Mode                 | Y                    |
 | CurrencyCode         | 840                  |
 
@@ -108,9 +108,9 @@ Please note the "CurrencyCode" field is for US Dollar. If you are using PayFuse 
 | Field                | Test Value                   | 
 | -------------------- |:---------------------------- | 
 | Server.Address       | https://orbitalvar1.paymentech.net/authorize | 
-| MerchantID           | Allocated by Gateway|
-| BIN                  | Allocated by Gateway |
-| TerminalID           | Allocated by Gateway |
-| IndustryType         |  Allocated by Gateway |
-| CurrencyCode         |  Allocated by Gateway |
-| CurrencyExponent    |  Allocated by Gateway |
+| MerchantID           | `<Obtain account info from gateway provider>`|
+| BIN                  | `<Obtain account info from gateway provider>` |
+| TerminalID           | `<Obtain account info from gateway provider>` |
+| IndustryType         | `<Obtain account info from gateway provider>` |
+| CurrencyCode         | `<Obtain account info from gateway provider>` |
+| CurrencyExponent     | `<Obtain account info from gateway provider>` |
