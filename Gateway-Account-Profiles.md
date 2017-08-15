@@ -4,14 +4,16 @@ PayFabric support multiple and growing payment gateways. Each gateway will have 
 
 And currently, PayFabric support below gateways.
 * Payflowpro (Paypal)
-* FristData GGe4
+* FirstData GGe4 (Payeezy)
 * USAePey
 * Authorize.Net
 * WorldPay
+* Cybersource SOAP
 * Cybersource
 * Moneris
-* PayFuse
 * Paymentech
+* Forte
+* FrontStream Fundraising Pro
 
 We only listed the minimum required fields for **sandbox** environment to get the testing running. Live environment of gateways will have same field list but different field values. You might want to go back [Setup Gateway Account](https://github.com/PayFabric/Portal/wiki#setup-gateway-account) to review the process of creating a gateway account profile on PayFabric.
 
