@@ -65,6 +65,21 @@ We only listed the minimum required fields for **sandbox** environment to get th
 | SubID                | `<Obtain account info from gateway provider>`      |
 | MerchantPIN          | `<Obtain account info from gateway provider>`      |
 
+## Cybersource SOAP
+
+| Field                | Test Value                   | 
+| -------------------- |:---------------------------- | 
+| Server.Address       | https://ics2wstesta.ic3.com:443/commerce/1.x/transactionProcessor | 
+| MerchantID           | `<Obtain account info from gateway provider>` |
+| TRANSACTION_Key      | `<Obtain account info from gateway provider>` |
+| CurrencyCode         | `<Obtain account info from gateway provider>` |
+
+For gateway cybersource, there's a small difference. Gateway requires merchant use X509 certification file. You will see the two file uploading textbox on PayFabric like below:
+
+![fileuploading](https://s3-us-west-1.amazonaws.com/github-screenshot-repository/v2/gateway_cybersource.png)
+
+You will have to upload your X509 files allocated from gateway.
+
 ## Cybersource
 
 | Field                | Test Value                   | 
@@ -100,3 +115,26 @@ You will have to upload your X509 files allocated from gateway.
 | IndustryType         | `<Obtain account info from gateway provider>` |
 | CurrencyCode         | `<Obtain account info from gateway provider>` |
 | CurrencyExponent     | `<Obtain account info from gateway provider>` |
+
+## Forte
+
+| Field                | Test Value                   | 
+| -------------------- |:---------------------------- | 
+| Server.Address       | https://sandbox.forte.net/api/v3 | 
+| OrganizationID       | `<Obtain account info from gateway provider>`|
+| LocationID           | `<Obtain account info from gateway provider>` |
+| APIAccessID          | `<Obtain account info from gateway provider>` |
+| APISecureKey         | `<Obtain account info from gateway provider>` |
+
+## FrontStream Fundraising Pro
+
+| Field                | Test Value                   | 
+| -------------------- |:---------------------------- | 
+| Server.Url           | https://secureuat.artezhq.com/api/ | 
+| UserName             | `<Obtain account info from gateway provider>`|
+| Password             | `<Obtain account info from gateway provider>` |
+| EventID              | `<Obtain account info from gateway provider>` |
+| CurrencyID           | `<Obtain account info from gateway provider>` |
+| OrganizationNameUDFID| `<Obtain account info from gateway provider>` |
+| CustomerIDUDFID      | `<Obtain account info from gateway provider>` |
+| InvoiceNumbersUDFID  | `<Obtain account info from gateway provider>` |
