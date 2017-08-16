@@ -76,12 +76,6 @@ We only listed the minimum required fields for **sandbox** environment to get th
 | TRANSACTION_Key      | `<Obtain account info from gateway provider>` |
 | CurrencyCode         | `<Obtain account info from gateway provider>` |
 
-For gateway cybersource, there's a small difference. Gateway requires merchant use X509 certification file. You will see the two file uploading textbox on PayFabric like below:
-
-![fileuploading](https://s3-us-west-1.amazonaws.com/github-screenshot-repository/v2/gateway_cybersource.png)
-
-You will have to upload your X509 files allocated from gateway.
-
 ## Cybersource
 
 | Field                | Test Value                   | 
