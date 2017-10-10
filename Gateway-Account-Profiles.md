@@ -28,7 +28,7 @@ We only listed the required fields as below. You might want to go back [Setup Ga
 | UserID   | `<Obtain account info from gateway provider>`      |
 | Password | `<Obtain account info from gateway provider>`      |
 
-## FirstData GGe4
+## FirstData GGe4 (Payeezy)
 
 | Field         | Value                   | 
 | ------------- |:---------------------------- | 
