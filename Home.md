@@ -1,5 +1,5 @@
 # Quick Start in Five Minutes
-To begin integrating with PayFabric, developers will need to pre-configure a few thing on PayFabric portal. In the simplest scenario where you are just consuming the **Payment APIs**, you must
+To begin integrating with PayFabric, developers will first need to pre-configure a few thing on their PayFabric portal. In the simplest scenario where you are just consuming the **Payment APIs**, you must
 * [Sign up a PayFabric Account](https://github.com/PayFabric/Portal/wiki#Sign-up)
 * [Define Devices](https://github.com/PayFabric/Portal/wiki#define-devices)
 * [Setup a Gateway Account](https://github.com/PayFabric/Portal/wiki#setup-gateway-account)
@@ -23,34 +23,34 @@ You must create at least one device ([Glossary](https://github.com/PayFabric/Por
 
 ![device id](https://s3-us-west-1.amazonaws.com/github-screenshot-repository/v2/deviceid.png)
 
-You can keep on adding multiple devices based on the business needs of your company. Normally, there will be one device corresponding to each kind of application. Different applications may have different demands when displaying the PayFabric hosted payment page. This is where **PayFabric Theme** coming into the picture. A "Theme" can be assigned to a device enabling the PayFabric hosted page to get a specific UI when loading at that device. Notice the column named "Default Theme" in the grid pictured above. Until you've created your first theme, you will see the message "You don't have a theme, you can go to Theme page to create one". 
+You may continue adding multiple devices based on the business needs of your company. Normally, there will be one device corresponding to each kind of application. Different applications may have different demands when displaying the PayFabric hosted payment page. This is where **PayFabric Theme** coming into the picture. A "Theme" can be assigned to a device enabling the PayFabric hosted page to get a specific UI when loading at that device. Notice the column named "Default Theme" in the grid pictured above. Until you've created your first theme, you will see the message "You don't have a theme, you can go to Theme page to create one". 
 
 The "Themes" page can be displayed by navigating to **Settings > DEV Central > Themes** on the left menu. You will be landing on below page. To create a new theme, you can click the button "Create New" and save. The below screen demos the simplest example, that is, change all the hyperlink's font color to red. And of course, you can add more css code here to affect the PayFabric hosted payment/wallet page. However, if you don't utilize the PayFabric hosted payment/wallet page, you can feel free to leave it blank.
 
 ![themes](https://s3-us-west-1.amazonaws.com/github-screenshot-repository/v2/themes.png)
 
-After this step, you can go back to "Device Management" page and configure the "Default Theme" for your device. Besides configuring theme for device, you can also "Change" device name, "Reset" device password, "Revoke" the device, or "Delete" this device. "Revoke" device means regenerate the GUID, this is for better security concerns.
+After this step you can go back to "Device Management" page to configure the "Default Theme" for your device. Besides configuring the theme for this device, you can also "Change" device name, "Reset" device password, "Revoke" the device, or "Delete" this device. "Revoke" device will regenerate a new GUID is the case of a security concerns.
 
-> Please keep your device id and password secure. If it's possible, you will want to change the device password periodically to improve the security level.
+> Please keep your device id and password secure.  To keep your device secure it is recommended to periodically change your device password.
 
 
 ## Setup Gateway Account
-Merchant's gateway account information has to be encrypted and stored into PayFabric before any payment transaction can be successfully submitted onto. By navigating through **Settings > Gateway Account**, you can open the page to create new gateway account profile by clicking "+ Add New Gateway" link > "Use your Existing Gateway" button, the below screen is displayed to you. You will populate all necessary fields in the form.
+Merchant's gateway account information must be encrypted and stored on PayFabric before any transactions can be submitted for processing. By navigating through **Settings > Gateway Account**, you can open the page to create new gateway account profiles.  By clicking "+ Add New Gateway" link > "Use your Existing Gateway" button, the screen below will be displayed. Use the credentials provided by your payment gateway to populate all of the necessary fields on this form.
 
 ![gateway 2](https://s3-us-west-1.amazonaws.com/github-screenshot-repository/v2/gateway_profile.png)
 
-The 4 fields above the section "Gateway Fields" are required by PayFabric system, whereas, those fields within the "Gateway Fields" section are required by gateway. So that, for different gateways, the gateway fields are  different. The explanation of PayFabric fields are as below, and we will introduce the gateway fields in separate chapters.
+The four fields above the "Gateway Fields" section are required by PayFabric system, whereas, those fields within the "Gateway Fields" section are required by gateway.  Each different gateway will have its own required fields. The explanation of PayFabric fields are described below.  We introduce the gateway fields in a separate section.
 
 | Field                | Definition   | 
 | :--------------------|:-------------| 
 | Name                 | Gateway account profile name to identify the record. Must be unique. | 
-| Connector            | Corresponding to payment gateways supported by PayFabric | 
-| Processor            | Filtered by Connector. These are corresponding to the bank processors belong to a specific payment gateway. |
-| Card Class           | Credit or ECheck. These are tender types this connector and process can support.|  
+| Connector            | Corresponding to payment gateways supported by PayFabric. | 
+| Processor            | Filtered by Connector. These are corresponding to the bank processors belonging to a specific payment gateway. |
+| Card Class           | Credit or ECheck. These are tender types which this connector and processor can support.|  
 
-By picking up one connector, "Gateway Fields" section is displayed, where merchant will populate the necessary fields. To see in-depth details for the required fields for each gateway, check out the [Gateway Account Profiles](https://github.com/PayFabric/Portal/wiki/Gateway-Account-Profiles) page.
+After choosing a connector the "Gateway Fields" section will be displayed.  There the merchant will populate the necessary fields. For in-depth details about the required fields for each gateway, refer to the [Gateway Account Profiles](https://github.com/PayFabric/Portal/wiki/Gateway-Account-Profiles) page.
 
-So, that's it! You are ready now to call the PayFabric Payment API. See more details [here](https://github.com/PayFabric/APIs/tree/master) on the functionalities of our PayFabric API.
+That's it! You are now ready to call the PayFabric Payment API. See more details [here](https://github.com/PayFabric/APIs/tree/master) on the functionalities of our PayFabric API.
 
 # Advanced Settings
 For those developers who want to integrate **PayFabric Hosted Payment Page (PCI DSS Certified)** 
