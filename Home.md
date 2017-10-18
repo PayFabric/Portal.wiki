@@ -1,31 +1,31 @@
-# Quick Start in five minutes
-To start integration with PayFabric, developers will have to pre-configure something on PayFabric portal. The simplest scenario is you are just consuming the **Payment APIs**, in this case, you have to
+# Quick Start in Five Minutes
+To begin integrating with PayFabric, developers will need to pre-configure a few thing on PayFabric portal. In the simplest scenario where you are just consuming the **Payment APIs**, you must
 * [Sign up a PayFabric Account](https://github.com/PayFabric/Portal/wiki#Sign-up)
 * [Define Devices](https://github.com/PayFabric/Portal/wiki#define-devices)
 * [Setup a Gateway Account](https://github.com/PayFabric/Portal/wiki#setup-gateway-account)
 
 
-## Sign up
+## Sign Up
 
-The process of registering an account for Sandbox PayFabric is almost the same with other web applications in general. You will navigate your browser to ``https://www.payfabric.com``, click 'Sign up' link, and populate all necessary fields of registration form to submit. Later, you will receive an activation email from support@payfabric.com, which contains an activation link you have to confirm your registration.
+The process of registering an account for Sandbox PayFabric is similar to other web applications in general. You will navigate your browser to ``https://www.payfabric.com``, click 'Sign up' link, and populate all necessary fields of registration form before submitting. Soon you will receive an activation email from support@payfabric.com containing an activation link which you must click on to confirm your registration.
 
 
-## Sign in
+## Sign In
 
-Click 'click here' link on the activation page, you can login PayFabric portal with your activated account, and you also can login later either through navigate to ``https://www.payfabric.com``, click 'Sign in' link or navigate to ``https://www.payfabric.com/portal`` directly.
+Click on the 'click here' link on the activation page to login to PayFabric portal with your activated account.  You may log back in by navigating to ``https://www.payfabric.com`` then clicking the 'Sign in' link, or by navigating to ``https://www.payfabric.com/portal`` directly.
 
 
 ## Access PayFabric Service
 Click 'Access PayFabric Sandbox' to start using test PayFabric payment service.
 
 ## Define Devices
-You have to create at least one device ([Glossary](https://github.com/PayFabric/Portal/#glossary)) before consuming Payment APIs. To populate a new Device ID, navigate through **Settings > DEV Central > Devices**. You will be redirected to page "Device Management". Initially, this screen has only one **Generate** button. Then you can click this button and populate fields "Device Name", "Password", "Confirm Password", and click "Save". You will get this screen. 
+You must create at least one device ([Glossary](https://github.com/PayFabric/Portal/#glossary)) before consuming Payment APIs. To populate a new Device ID, navigate through **Settings > DEV Central > Devices**, then you will be redirected to "Device Management" page. Initially, this screen has only one **Generate** button. Click that button, populate "Device Name", "Password" and "Confirm Password", then click "Save". Next you will see this screen. 
 
 ![device id](https://s3-us-west-1.amazonaws.com/github-screenshot-repository/v2/deviceid.png)
 
-You can keep on adding multiple devices based on your business scenarios of your company. Normally, one device is corresponding to one kind of application. Different application may have different demand of displaying PayFabric hosted payment page. This is **PayFabric Theme** coming into picture. A "Theme" can be assigned to a device to enable the PayFabric hosted page get a specific UI when loading at that device. You must notice that there's a column in above grid, named "Default Theme". However you will be informed "You don't have a theme, you can go to Theme page to create one" at this moment. 
+You can keep on adding multiple devices based on the business needs of your company. Normally, there will be one device corresponding to each kind of application. Different applications may have different demands when displaying the PayFabric hosted payment page. This is where **PayFabric Theme** coming into the picture. A "Theme" can be assigned to a device enabling the PayFabric hosted page to get a specific UI when loading at that device. Notice the column named "Default Theme" in the grid pictured above. Until you've created your first theme, you will see the message "You don't have a theme, you can go to Theme page to create one". 
 
-The "Themes" page can be displayed by navigating **Settings > DEV Central > Themes** on the left menu. You will be landing on below page. To create a new theme, you can click the button "Create New" and save. The below screen demos the simplest example, that is, change all the hyperlink's font color to red. And of course, you can add more css code here to affect the PayFabric hosted payment/wallet page. However, if you don't utilize the PayFabric hosted payment/wallet page, you can feel free to leave it blank.
+The "Themes" page can be displayed by navigating to **Settings > DEV Central > Themes** on the left menu. You will be landing on below page. To create a new theme, you can click the button "Create New" and save. The below screen demos the simplest example, that is, change all the hyperlink's font color to red. And of course, you can add more css code here to affect the PayFabric hosted payment/wallet page. However, if you don't utilize the PayFabric hosted payment/wallet page, you can feel free to leave it blank.
 
 ![themes](https://s3-us-west-1.amazonaws.com/github-screenshot-repository/v2/themes.png)
 
